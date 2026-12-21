@@ -431,10 +431,29 @@
                         new opportunities.
                     </p>
 
-                 <a href="mailto:ayaabeed123@gmail.com"
-   class="btn primary-btn">
+                 
+<a
+    href="mailto:ayaabeed123@gmail.com"
+    class="btn primary-btn"
+    id="emailBtn">
     Send Me an Email
 </a>
+
+<script>
+document.getElementById("emailBtn").addEventListener("click", function(e) {
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+    if (!isMobile) {
+        e.preventDefault();
+
+        window.open(
+            "https://mail.google.com/mail/?view=cm&fs=1&to=ayaabeed123@gmail.com",
+            "_blank"
+        );
+    }
+});
+</script>
+
 
                     <div class="contact-details">
                         <p>📧 ayaabeed123@gmail.com</p>
